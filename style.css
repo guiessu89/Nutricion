@@ -127,3 +127,10 @@ html{width:100%;overflow-x:clip;-webkit-text-size-adjust:100%}body{min-width:0;m
 .wearable-metrics>div{min-width:0;padding:10px;background:white;border-radius:10px;display:flex;flex-direction:column;gap:3px}
 .wearable-metrics small{color:#708377}.wearable-metrics strong{font-size:17px;color:#204e43}
 .wearable-workout{margin:10px 0 0;font-size:14px}
+
+/* Two rolling averages based on recorded days, not calendar days. */
+.rolling-averages{display:flex;flex-direction:column;gap:3px;min-width:0;margin:4px 0 7px}
+.rolling-averages .rolling-average{margin:0;line-height:1.35;overflow-wrap:normal}
+.calorie-summary .rolling-averages{margin:5px 0 8px}
+.stat .rolling-averages{margin:4px 0 6px}
+@media(max-width:420px){.stat .rolling-averages{gap:4px}.stat .rolling-averages .rolling-average{font-size:.68rem}}
